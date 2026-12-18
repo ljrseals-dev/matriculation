@@ -1,0 +1,44 @@
+Matriculation-firstgraph-transference-bridge
+==========================================
+
+This software is licensed under the MIT License (see LICENSE).
+
+Upstream Boundaries
+-------------------
+
+1. AReaL 2.0
+   - License: Apache-2.0
+   - Status: External service / dependency only.
+   - This repository NEVER copies, vendors, or embeds AReaL source code.
+   - Interaction occurs exclusively across the ArealClient protocol boundary
+     (infer / train_step / push_weights / optional staleness).
+   - Consumers of this MIT package may independently depend on AReaL under
+     its Apache-2.0 terms.
+
+2. first-graph
+   - License: MIT
+   - Status: External service / dependency only.
+   - Interaction occurs exclusively across the FirstGraphClient protocol
+     boundary (embedding / write).
+   - No first-graph source is copied into this repository.
+
+Patent-Boundary Notice
+----------------------
+
+Certain combinations of features (cohort-age-indexed staggered windows +
+dual-signal transference gate + persistent dual-graph write-back) are
+documented as "potentially patentable candidates" (class C). These
+components are isolated behind configuration flags and the L1 interfaces.
+The core U-class (unpatented / prior-art / standard) components remain
+distributable under MIT even if any C combination is later claimed,
+licensed, or replaced.
+
+This NOTICE does not constitute legal advice. Any patent claim drafting,
+§101/§103 analysis, or assertion of patent rights must be reviewed by
+qualified counsel.
+
+Prior-Art Hygiene
+-----------------
+
+See PRIOR_ART.md for known references and the specific distinction claimed
+by the C combination.

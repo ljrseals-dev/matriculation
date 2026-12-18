@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matriculation-firstgraph-transference-bridge"
+version = "0.1.0"
+description = "MIT-licensed adapter connecting AReaL 2.0 asynchronous RL services to first-graph persistent dual-graph memory with staggered two-cohort transference schedule."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Matriculation-firstgraph-transference-bridge contributors" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+]
+keywords = [
+    "reinforcement-learning",
+    "multi-agent",
+    "transference",
+    "dual-graph",
+    "cohort-scheduling",
+    "AReaL",
+    "first-graph",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.scripts]
+bridge = "bridge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bridge*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
